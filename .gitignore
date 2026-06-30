@@ -1,6 +1,6 @@
 # prod
 dist/
-
+yarn.lock
 # dev
 .yarn/
 !.yarn/releases
